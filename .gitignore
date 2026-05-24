@@ -57,3 +57,16 @@ out/
 *.pem
 *.key
 credentials.json
+
+# Stock data files (too large for GitHub)
+stocks/
+*.csv
+backtest_*.csv
+*.xlsx
+*.xls
+
+# Large data directories
+data/
+*.parquet
+*.h5
+*.hdf5
